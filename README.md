@@ -19,6 +19,7 @@ ITI 9-Month Professional Training Program (Open-Source Applications Development,
 - **[multi-role-product-approval-api](https://github.com/NadaEhab00/multi-role-product-approval-api)** - Standalone Laravel + Sanctum + PostgreSQL API with custom Vendor/Admin middleware and standardized `ApiResponseTrait` - *Solo project*
 - **[hotel-management-laravel](https://github.com/NadaEhab00/hotel-management-laravel)** - Laravel 12, Inertia.js & Vue.js Hotel Management System (Admin/Manager/Receptionist controllers, Spatie RBAC, ban/unban, MediaLibrary) - *21 commits, 4-dev team*
 - **[bash-cli-dbms-engine](https://github.com/NadaEhab00/bash-cli-dbms-engine)** - Interactive CLI Relational DBMS Engine written in Bash Shell Script on Linux
+- **[jewelry-ecommerce-nodejs](https://github.com/NadaEhab00/jewelry-ecommerce-nodejs)** - Node.js, Express.js 5 & MongoDB (Mongoose) Jewelry E-Commerce Platform with Angular storefront (related-products `$ne` query & wishlist API) - *3 commits, 4-dev team*
 
 ---
 
